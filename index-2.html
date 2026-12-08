@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bike Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <a href="#home" class="logo">
+      <img src="logo.svg" alt="Bike Hub logo">
+      <span>Bike Hub</span>
+    </a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#order">Buy Now</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <h2>Ride Further. Ride Better.</h2>
+    <p>Quality bikes, parts, and repair services all in one place.</p>
+    <a href="#products" class="button">Shop Bikes</a>
+    <a href="#services" class="button outline">Our Services</a>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="section" id="products">
+    <h2>Our Products</h2>
+    <div class="grid">
+      <div class="card"><div class="emoji">🚵</div><h3>TrailBlazer 29er</h3><p class="type">Mountain Bike</p><p class="price">₱18,500</p><a href="#order" class="button">Buy Now</a></div>
+      <div class="card"><div class="emoji">⛰️</div><h3>Rockhopper X</h3><p class="type">Mountain Bike</p><p class="price">₱22,900</p><a href="#order" class="button">Buy Now</a></div>
+      <div class="card"><div class="emoji">🚴</div><h3>Velocity Road Pro</h3><p class="type">Road Bike</p><p class="price">₱27,500</p><a href="#order" class="button">Buy Now</a></div>
+      <div class="card"><div class="emoji">🏁</div><h3>Aero Speed 700</h3><p class="type">Road Bike</p><p class="price">₱31,000</p><a href="#order" class="button">Buy Now</a></div>
+      <div class="card"><div class="emoji">🌆</div><h3>Urban Cruiser</h3><p class="type">City Bike</p><p class="price">₱12,500</p><a href="#order" class="button">Buy Now</a></div>
+      <div class="card"><div class="emoji">🚲</div><h3>Commuter Lite</h3><p class="type">City Bike</p><p class="price">₱9,800</p><a href="#order" class="button">Buy Now</a></div>
+      <div class="card"><div class="emoji">⛑️</div><h3>Safety Helmet</h3><p class="type">Accessory</p><p class="price">₱1,200</p><a href="#order" class="button">Buy Now</a></div>
+      <div class="card"><div class="emoji">💡</div><h3>LED Light Set</h3><p class="type">Accessory</p><p class="price">₱650</p><a href="#order" class="button">Buy Now</a></div>
+      <div class="card"><div class="emoji">🔒</div><h3>Heavy-Duty Lock</h3><p class="type">Accessory</p><p class="price">₱800</p><a href="#order" class="button">Buy Now</a></div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section alt" id="services">
+    <h2>Our Services</h2>
+    <div class="grid">
+      <div class="card"><div class="emoji">🔧</div><h3>Repair &amp; Maintenance</h3><p>Tune-ups, brake and gear adjustments, flat fixes.</p></div>
+      <div class="card"><div class="emoji">🛠️</div><h3>Custom Builds</h3><p>A bike built to your style and budget.</p></div>
+      <div class="card"><div class="emoji">🚚</div><h3>Delivery</h3><p>Fast, safe delivery straight to your door.</p></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <h2>About Bike Hub</h2>
+    <p class="about-text">Bike Hub is a local bike shop built for riders of every level. We sell reliable bikes and accessories, and our mechanics keep you on the road. Our goal is simple: make cycling affordable, safe, and fun for everyone.</p>
+  </section>
+
+  <!-- BUY NOW / ORDER (no cart: you order directly) -->
+  <section class="section alt" id="order">
+    <h2>Buy Now</h2>
+    <p class="about-text">No cart needed. Choose your item and place your order directly.</p>
+    <form class="order-form" action="#thanks" method="get">
+      <label>Item
+        <select name="item" required>
+          <option value="">-- Choose an item --</option>
+          <option>TrailBlazer 29er – ₱18,500</option>
+          <option>Rockhopper X – ₱22,900</option>
+          <option>Velocity Road Pro – ₱27,500</option>
+          <option>Aero Speed 700 – ₱31,000</option>
+          <option>Urban Cruiser – ₱12,500</option>
+          <option>Commuter Lite – ₱9,800</option>
+          <option>Safety Helmet – ₱1,200</option>
+          <option>LED Light Set – ₱650</option>
+          <option>Heavy-Duty Lock – ₱800</option>
+        </select>
+      </label>
+      <label>Quantity <input type="number" name="qty" min="1" value="1" required></label>
+      <label>Full Name <input type="text" name="name" required></label>
+      <label>Phone Number <input type="tel" name="phone" required></label>
+      <label>Delivery Address <textarea name="address" rows="3" required></textarea></label>
+      <label>Payment
+        <select name="payment" required>
+          <option>Cash on Delivery</option>
+          <option>GCash</option>
+          <option>Pick up in store</option>
+        </select>
+      </label>
+      <button type="submit" class="button">Place Order</button>
+    </form>
+    <p class="thanks" id="thanks">✅ Thank you! Your order was received. We will contact you soon.</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Bike Hub. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
